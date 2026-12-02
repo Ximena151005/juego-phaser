@@ -1,0 +1,26 @@
+# Dependencias (se reinstalan con: npm install)
+node_modules/
+
+# Secretos y configuración local: solo se sube la plantilla .env.example
+.env
+.env.*
+!.env.example
+
+# Registros de Node y npm
+*.log
+npm-debug.log*
+
+# Reportes de pruebas
+coverage/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración personal del editor
+.vscode/
+.idea/
+
+# Respaldos y entregas empaquetadas
+*.zip
+*.bak
